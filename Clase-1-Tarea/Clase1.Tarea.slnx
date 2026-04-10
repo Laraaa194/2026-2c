@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Clase1.Consola/Clase1.Consola.csproj" Id="da2d46a4-c79a-48f0-b57a-ed3e88d1556e" />
+  <Project Path="Clase1.Logica/Clase1.Logica.csproj" Id="a61866fb-c10b-4ff3-a08d-d45b4402d0c2" />
+  <Project Path="Clase1.Test/Clase1.Test.csproj" Id="167bc224-4ec4-4007-94ba-afd83834cc96" />
+</Solution>
